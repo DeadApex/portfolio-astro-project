@@ -8,9 +8,9 @@
   },
   "type": "module",
   "keywords": [],
-  "author": "Matthias Claessen",
+  "author": "",
   "license": "ISC",
   "devDependencies": {
-    "puppeteer": "^21.3.8"
+    "puppeteer": "latest"
   }
 }
