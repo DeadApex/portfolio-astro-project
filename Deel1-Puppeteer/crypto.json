@@ -1,0 +1,90 @@
+[
+  {
+    "url": "https://crypto.com/en/price/ethereum",
+    "cryptoName": "Ethereum",
+    "symbol": "ETH",
+    "price": 3272.85,
+    "change24Hours": -4.49,
+    "volume24Hours": 46590000000,
+    "allTimeLow": 0.4,
+    "allTimeHigh": 4152.4,
+    "totalSupply": 120700000
+  },
+  {
+    "url": "https://crypto.com/en/price/bnb",
+    "cryptoName": "BNB",
+    "symbol": "BNB",
+    "price": 916.17,
+    "change24Hours": -2.21,
+    "volume24Hours": 3690000000,
+    "allTimeLow": 139,
+    "allTimeHigh": 1130.13,
+    "totalSupply": 139180000
+  },
+  {
+    "url": "https://crypto.com/en/price/litecoin",
+    "cryptoName": "Litecoin",
+    "symbol": "LTC",
+    "price": 80.32,
+    "change24Hours": -3.02,
+    "volume24Hours": 795870000,
+    "allTimeLow": 1.12,
+    "allTimeHigh": 328.13,
+    "totalSupply": 84000000
+  },
+  {
+    "url": "https://crypto.com/en/price/monero",
+    "cryptoName": "Monero",
+    "symbol": "XMR",
+    "price": 264.15,
+    "change24Hours": -2.26,
+    "volume24Hours": 193430000,
+    "allTimeLow": 0.34,
+    "allTimeHigh": 399.3,
+    "totalSupply": 18450000
+  },
+  {
+    "url": "https://crypto.com/en/price/bittensor",
+    "cryptoName": "bittensor",
+    "symbol": "TAO",
+    "price": 334.67,
+    "change24Hours": -4.77,
+    "volume24Hours": 389110000,
+    "allTimeLow": 0.12,
+    "allTimeHigh": 689.3,
+    "totalSupply": 21000000
+  },
+  {
+    "url": "https://crypto.com/en/price/okb",
+    "cryptoName": "OKB",
+    "symbol": "OKB",
+    "price": 136.34,
+    "change24Hours": -4.34,
+    "volume24Hours": 92420000,
+    "allTimeLow": 0.51,
+    "allTimeHigh": 199.47,
+    "totalSupply": 21000000
+  },
+  {
+    "url": "https://crypto.com/en/price/pax-gold",
+    "cryptoName": "PAX Gold",
+    "symbol": "PAXG",
+    "price": 3508.96,
+    "change24Hours": -0.96,
+    "volume24Hours": 720900000,
+    "allTimeLow": 1344.88,
+    "allTimeHigh": 3809.18,
+    "totalSupply": 330178
+  },
+  {
+    "url": "https://crypto.com/en/price/tether-gold",
+    "cryptoName": "Tether Gold",
+    "symbol": "XAUT",
+    "price": 3501.36,
+    "change24Hours": -1.12,
+    "volume24Hours": 445080000,
+    "allTimeLow": 1348.34,
+    "allTimeHigh": 3765.44,
+    "totalSupply": 246524
+  }
+]

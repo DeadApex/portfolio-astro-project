@@ -12,6 +12,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "puppeteer": "latest"
+    "puppeteer": "^24.25.0"
   }
 }

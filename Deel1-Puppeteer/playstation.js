@@ -1,7 +1,8 @@
 import puppeteer from 'puppeteer';
+import fs from 'fs';
 
-// Scrape Playstations
 async function scrapePlaystations() {
+  const path = './playstation.json';
   const browser = await puppeteer.launch({ headless: 'new' });
   const page = await browser.newPage();
   await page.setUserAgent('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/117.0.0.0 Safari/537.36');
@@ -12,18 +13,24 @@ async function scrapePlaystations() {
   const products = await page.$$eval('.product-card', (rows) => {
     return rows.map((row) => ({
       productTitle: row.querySelector('.product-card__title').textContent.trim(),
-      price: row.querySelector('.sales-price__current').textContent.trim(),
-      // TODO: Voeg beschikbaarheid toe
+      price: parseInt((row.querySelector('.sales-price__current').textContent.trim()).replace(',-', '')),
+      available: row.querySelector('.color--available') ? true : false,
     }));
   });
 
-  const filteredProducts = products.filter((product) => {
-    product.price > 600;
-  });
+  const filteredProducts = products.filter((product) => product.price > 600);
 
   console.log(pageTitle);
   console.log(products);
   console.log(filteredProducts);
+
+  if (fs.existsSync(path)) {
+    console.log('File already exists. Updating...');
+  } else {
+    console.log('File does not exist. Creating new file...');
+  }
+
+  fs.writeFileSync('./playstation.json', JSON.stringify(filteredProducts, null, 2));
 
   await browser.close();
 }

@@ -1,0 +1,189 @@
+[
+  {
+    "url": "https://www.coolblue.be/nl/product/962494/acer-aspire-17-a17-51m-54ex-azerty.html",
+    "laptopName": "Acer Aspire 17 A17-51M-54EX Azerty",
+    "price": 699,
+    "numberOfReviews": 8,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core i5",
+    "hardDriveSize": 512,
+    "screenSize": 17.3
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/963916/lenovo-ideapad-slim-5-16irh10-83hs0095mb-azerty.html",
+    "laptopName": "Lenovo IdeaPad Slim 5 16IRH10 83HS0095MB Azerty",
+    "price": 749,
+    "numberOfReviews": 1,
+    "available": true,
+    "ram": 24,
+    "processor": "Intel Core i5",
+    "hardDriveSize": 512,
+    "screenSize": 16
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/957512/asus-vivobook-oled-x1505va-l1647w-azerty.html",
+    "laptopName": "ASUS Vivobook OLED X1505VA-L1647W Azerty",
+    "price": 899,
+    "numberOfReviews": 13,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core i7",
+    "hardDriveSize": 1024,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/958511/hp-pavilion-se-15-fc0950nb-azerty.html",
+    "laptopName": "HP Pavilion SE 15-fc0950nb Azerty",
+    "price": 549,
+    "numberOfReviews": 1,
+    "available": true,
+    "ram": 16,
+    "processor": "AMD Ryzen 5",
+    "hardDriveSize": 512,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/963928/lenovo-ideapad-slim-3-oled-15irh10-83k100hbmb-azerty.html",
+    "laptopName": "Lenovo IdeaPad Slim 3 OLED 15IRH10 83K100HBMB Azerty",
+    "price": 899,
+    "numberOfReviews": 5,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core i7",
+    "hardDriveSize": 1024,
+    "screenSize": 15.1
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/958983/samsung-galaxy-book5-360-oled-copilot-pc-np750qha-kb3be-azerty.html",
+    "laptopName": "Samsung Galaxy Book5 360 OLED Copilot+ PC NP750QHA-KB3BE Azerty",
+    "price": 1199,
+    "numberOfReviews": 2,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core Ultra 5",
+    "hardDriveSize": 512,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/966003/lenovo-ideapad-slim-3-15iah8-83er00mmmb-azerty.html",
+    "laptopName": "Lenovo IdeaPad Slim 3 15IAH8 83ER00MMMB Azerty",
+    "price": 599,
+    "numberOfReviews": 3,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core i5",
+    "hardDriveSize": 512,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/962827/hp-omnibook-7-copilot-pc-17-dc0970nb-azerty.html",
+    "laptopName": "HP OmniBook 7 Copilot+ PC 17-dc0970nb Azerty",
+    "price": 1399,
+    "numberOfReviews": 0,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core Ultra 7",
+    "hardDriveSize": 1024,
+    "screenSize": 17.3
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/962822/hp-laptop-17-cn3955nb-azerty.html",
+    "laptopName": "HP Laptop 17-cn3955nb Azerty",
+    "price": 699,
+    "numberOfReviews": 5,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core 5",
+    "hardDriveSize": 512,
+    "screenSize": 17.3
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/963929/lenovo-ideapad-slim-3-oled-15irh10-83k100hcmb-azerty.html",
+    "laptopName": "Lenovo IdeaPad Slim 3 OLED 15IRH10 83K100HCMB Azerty",
+    "price": 799,
+    "numberOfReviews": 5,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core i5",
+    "hardDriveSize": 1024,
+    "screenSize": 15.1
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/963607/asus-vivobook-go-15-e1504fa-bq2071w-azerty.html",
+    "laptopName": "ASUS Vivobook Go 15 E1504FA-BQ2071W Azerty",
+    "price": 549,
+    "numberOfReviews": 1,
+    "available": true,
+    "ram": 16,
+    "processor": "AMD Ryzen 5",
+    "hardDriveSize": 512,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/958515/hp-pavilion-se-15-fd0979nb-azerty.html",
+    "laptopName": "HP Pavilion SE 15-fd0979nb Azerty",
+    "price": 849,
+    "numberOfReviews": 0,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core i7",
+    "hardDriveSize": 1024,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/963922/lenovo-ideapad-slim-3-15abr8-82xm010tmb-azerty.html",
+    "laptopName": "Lenovo IdeaPad Slim 3 15ABR8 82XM010TMB Azerty",
+    "price": 529,
+    "numberOfReviews": 0,
+    "available": true,
+    "ram": 16,
+    "processor": "AMD Ryzen 5",
+    "hardDriveSize": 512,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/963926/lenovo-ideapad-slim-3-15irh10-83k100ggmb-azerty.html",
+    "laptopName": "Lenovo IdeaPad Slim 3 15IRH10 83K100GGMB Azerty",
+    "price": 629,
+    "numberOfReviews": 3,
+    "available": true,
+    "ram": 16,
+    "processor": "Intel Core i5",
+    "hardDriveSize": 512,
+    "screenSize": 15.3
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/963610/asus-vivobook-s15-m5506wa-ma071w-azerty.html",
+    "laptopName": "ASUS Vivobook S15 M5506WA-MA071W Azerty",
+    "price": 1399,
+    "numberOfReviews": 0,
+    "available": true,
+    "ram": 32,
+    "processor": "AMD Ryzen AI 9",
+    "hardDriveSize": 1024,
+    "screenSize": 15.6
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/961632/apple-macbook-air-15-inch-2025-m4-10-cpu-10-gpu-16gb-512gb-hemelsblauw-azerty.html",
+    "laptopName": "Apple MacBook Air 15 inch (2025) M4 (10 CPU/10 GPU) 16GB/512GB Hemelsblauw AZERTY",
+    "price": 1649,
+    "numberOfReviews": 0,
+    "available": true,
+    "ram": 16,
+    "processor": "Apple M4",
+    "hardDriveSize": 512,
+    "screenSize": 15.3
+  },
+  {
+    "url": "https://www.coolblue.be/nl/product/961631/apple-macbook-air-15-inch-2025-m4-10-cpu-10-gpu-16gb-512gb-middernacht-azerty.html",
+    "laptopName": "Apple MacBook Air 15 inch (2025) M4 (10 CPU/10 GPU) 16GB/512GB Middernacht AZERTY",
+    "price": 1619,
+    "numberOfReviews": 0,
+    "available": true,
+    "ram": 16,
+    "processor": "Apple M4",
+    "hardDriveSize": 512,
+    "screenSize": 15.3
+  }
+]

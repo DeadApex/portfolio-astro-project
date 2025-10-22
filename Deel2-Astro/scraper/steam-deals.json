@@ -1,208 +1,63 @@
 [
   {
-    "title": "EA SPORTS FC™ 25",
+    "title": "Counter-Strike 2",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
-    "title": "Frostpunk 2",
+    "title": "Football Manager 26",
+    "isDiscounted": true,
+    "discountPercentage": 10
+  },
+  {
+    "title": "EA SPORTS FC™ 26",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
     "title": "Steam Deck",
-    "isDiscounted": true,
-    "discountPercentage": 15
-  },
-  {
-    "title": "Warhammer 40,000: Space Marine 2",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
-    "title": "TCG Card Shop Simulator",
-    "isDiscounted": true,
-    "discountPercentage": 10
-  },
-  {
-    "title": "Satisfactory",
-    "isDiscounted": true,
-    "discountPercentage": 10
-  },
-  {
-    "title": "God of War Ragnarök",
+    "title": "Detroit: Become Human",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
-    "title": "Crusader Kings III",
-    "isDiscounted": true,
-    "discountPercentage": 70
+    "title": "F1® 25",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "CUFFBUST",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Manor Lords",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Microsoft Flight Simulator 2024",
+    "isDiscounted": false,
+    "discountPercentage": null
   },
   {
     "title": "Euro Truck Simulator 2",
-    "isDiscounted": true,
-    "discountPercentage": 75
-  },
-  {
-    "title": "Cyberpunk 2077",
-    "isDiscounted": true,
-    "discountPercentage": 50
-  },
-  {
-    "title": "The Sims™ 4",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
-    "title": "ELDEN RING",
-    "isDiscounted": true,
-    "discountPercentage": 30
-  },
-  {
-    "title": "DRAGON BALL: Sparking! ZERO",
+    "title": "Phasmophobia",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
-    "title": "Black Myth: Wukong",
+    "title": "Factorio",
     "isDiscounted": false,
     "discountPercentage": null
-  },
-  {
-    "title": "Total War: WARHAMMER III",
-    "isDiscounted": true,
-    "discountPercentage": 60
-  },
-  {
-    "title": "FINAL FANTASY XVI",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "THRONE AND LIBERTY",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Anno 1800",
-    "isDiscounted": true,
-    "discountPercentage": 75
-  },
-  {
-    "title": "Planet Coaster 2",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Age of Mythology: Retold",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Baldur's Gate 3",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "NBA 2K25",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Grounded",
-    "isDiscounted": true,
-    "discountPercentage": 50
-  },
-  {
-    "title": "American Truck Simulator",
-    "isDiscounted": true,
-    "discountPercentage": 75
-  },
-  {
-    "title": "Warframe",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Tom Clancy's Rainbow Six® Siege",
-    "isDiscounted": true,
-    "discountPercentage": 60
-  },
-  {
-    "title": "STAR WARS Jedi: Survivor™",
-    "isDiscounted": true,
-    "discountPercentage": 60
-  },
-  {
-    "title": "Sea of Thieves: 2024 Edition",
-    "isDiscounted": true,
-    "discountPercentage": 50
-  },
-  {
-    "title": "Call of Duty®",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Call of Duty®: Black Ops III",
-    "isDiscounted": true,
-    "discountPercentage": 67
-  },
-  {
-    "title": "Cyberpunk 2077: Phantom Liberty",
-    "isDiscounted": true,
-    "discountPercentage": 20
-  },
-  {
-    "title": "Microsoft Flight Simulator 40th Anniversary Edition",
-    "isDiscounted": true,
-    "discountPercentage": 50
-  },
-  {
-    "title": "Call of Duty®: Modern Warfare® III - BlackCell (Season 6)",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "The Crew Motorfest",
-    "isDiscounted": true,
-    "discountPercentage": 84
-  },
-  {
-    "title": "The Crew™ 2",
-    "isDiscounted": true,
-    "discountPercentage": 98
-  },
-  {
-    "title": "War Thunder",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Firestone: Online Idle RPG",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Total War: WARHAMMER II",
-    "isDiscounted": true,
-    "discountPercentage": 75
-  },
-  {
-    "title": "Two Point Campus",
-    "isDiscounted": true,
-    "discountPercentage": 80
-  },
-  {
-    "title": "Farming Simulator 25",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Call of Duty®: Modern Warfare® III",
-    "isDiscounted": true,
-    "discountPercentage": 50
   },
   {
     "title": "Rust",
@@ -210,42 +65,187 @@
     "discountPercentage": null
   },
   {
-    "title": "Valve Index® Headset",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Test Drive Unlimited Solar Crown",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Forza Horizon 5",
-    "isDiscounted": false,
-    "discountPercentage": null
-  },
-  {
-    "title": "Grand Theft Auto V",
+    "title": "Planet Coaster 2",
     "isDiscounted": true,
-    "discountPercentage": 66
+    "discountPercentage": 40
   },
   {
-    "title": "HELLDIVERS™ 2",
+    "title": "The Sims™ 4",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
-    "title": "Once Human",
+    "title": "RimWorld",
     "isDiscounted": false,
     "discountPercentage": null
   },
   {
-    "title": "Assetto Corsa Competizione",
+    "title": "Planet Zoo",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "House Flipper 2",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Assassin’s Creed® IV Black Flag™",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Supermarket Simulator",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Pro Cycling Manager 25",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Fishing Planet",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "De Sims™ 4 Op Avontuur Expansion Pack",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "American Truck Simulator",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Project Zomboid",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Farming Simulator 25",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Bloons TD 6",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "The Last of Us™ Part II Remastered",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Backseat Drivers",
     "isDiscounted": true,
-    "discountPercentage": 70
+    "discountPercentage": 20
   },
   {
-    "title": "Destiny 2",
+    "title": "The Last of Us™ Part I",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "EA SPORTS FC™ 25",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Garry's Mod",
+    "isDiscounted": true,
+    "discountPercentage": 50
+  },
+  {
+    "title": "RimWorld - Odyssey",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Stray",
+    "isDiscounted": true,
+    "discountPercentage": 40
+  },
+  {
+    "title": "Car Dealer Simulator",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Project Motor Racing",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Balatro",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "World of Tanks",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Factorio: Space Age",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Dota 2",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Tom Clancy's Rainbow Six® Siege X",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Tom Clancy’s Splinter Cell Blacklist",
+    "isDiscounted": true,
+    "discountPercentage": 75
+  },
+  {
+    "title": "Fast Food Simulator",
+    "isDiscounted": true,
+    "discountPercentage": 35
+  },
+  {
+    "title": "Teenage Mutant Ninja Turtles: Splinters lot",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Age of Empires IV: Anniversary Edition",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Lost Rift",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "ARK: Survival Ascended",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Farm Together 2",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Farm Together 2 - Meadow Pack",
+    "isDiscounted": false,
+    "discountPercentage": null
+  },
+  {
+    "title": "Stronghold Crusader: Definitive Edition",
     "isDiscounted": false,
     "discountPercentage": null
   }
