@@ -23,6 +23,10 @@ jobs:
         working-directory: Deel2-Astro/frontend
         run: npm install -g pnpm && pnpm install
 
+      - name: Install Playwright browsers
+        working-directory: Deel2-Astro/frontend
+        run: pnpm exec playwright install --with-deps
+
       - name: Build frontend
         working-directory: Deel2-Astro/frontend
         run: pnpm run build
