@@ -1,0 +1,36 @@
+---
+interface Game {
+  title: string;
+  isDiscounted: boolean;
+  discountPercentage: number | null;
+}
+
+interface Props {
+  games: Game[];
+}
+
+const { games } = Astro.props;
+---
+
+<ul class="divide-y divide-gray-200" id="game-list">
+  {
+    games.map((game) => (
+      <li
+        class="py-4 flex justify-between items-center game-item"
+        data-title={game.title.toLowerCase()}
+        data-discount={game.discountPercentage || 0}
+      >
+        <span class="text-sm font-medium text-gray-900">{game.title}</span>
+        {game.isDiscounted ? (
+          <span class="text-green-500 font-semibold px-2.5 py-0.5 rounded">
+            {game.discountPercentage}%
+          </span>
+        ) : (
+          <span class="text-gray-500 font-semibold px-2.5 py-0.5 rounded">
+            N/A
+          </span>
+        )}
+      </li>
+    ))
+  }
+</ul>

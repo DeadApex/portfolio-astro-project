@@ -1,0 +1,73 @@
+---
+import SearchInput from "../components/SearchInput.astro";
+import DiscountRangeSlider from "../components/DiscountRangeSlider.astro";
+import GameList from "../components/GameList.astro";
+import Layout from "../layouts/Layout.astro";
+
+import "../styles/global.css";
+
+import Steam from "../data/steam-deals.json";
+---
+
+<Layout>
+  <div class="container mx-auto py-4 space-y-8">
+    <h1 class="text-3xl">Game discount checker</h1>
+    <div class="grid grid-cols-2 gap-4">
+      <SearchInput />
+      <DiscountRangeSlider />
+    </div>
+    <GameList games={Steam} />
+  </div>
+</Layout>
+
+<script>
+  const searchInput = document.getElementById("game-search") as HTMLInputElement;
+  const discountSlider = document.getElementById("discount-slider") as HTMLInputElement;
+  const discountValue = document.getElementById("discount-value");
+  const gameItems = document.querySelectorAll(".game-item");
+
+  let currentSearchTerm = "";
+  let currentMinDiscount: number | null = null;
+  let isInitialized = false;
+
+  function initializeSlider() {
+    if (!isInitialized && discountSlider) {
+      currentMinDiscount = parseInt(discountSlider.value);
+      if (discountValue) {
+        discountValue.textContent = `${currentMinDiscount}%`;
+      }
+      isInitialized = true;
+    }
+  }
+
+  function filterGames() {
+    gameItems.forEach((item) => {
+      const title = item.getAttribute("data-title") || "";
+      const discount = parseInt(item.getAttribute("data-discount") || "0");
+
+      const matchesSearch = title.includes(currentSearchTerm);
+      const matchesDiscount = currentMinDiscount === null || (discount > 0 && discount >= currentMinDiscount);
+
+      if (matchesSearch && matchesDiscount) {
+        (item as HTMLElement).style.display = "flex";
+      } else {
+        (item as HTMLElement).style.display = "none";
+      }
+    });
+  }
+
+  searchInput.addEventListener("input", (e) => {
+    initializeSlider();
+    currentSearchTerm = (e.target as HTMLInputElement).value.toLowerCase();
+    filterGames();
+  });
+
+  discountSlider.addEventListener("input", (e) => {
+    initializeSlider();
+    currentMinDiscount = parseInt((e.target as HTMLInputElement).value);
+    if (discountValue) {
+      discountValue.textContent = `${currentMinDiscount}%`;
+    }
+    filterGames();
+  });
+</script>
