@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 test('displays list of games', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/astro-build');
 
     // Check if the game list exists
     const gameList = page.locator('#game-list');
@@ -27,7 +27,7 @@ test('displays list of games', async ({ page }) => {
 });
 
 test('displays input field to filter by name', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/astro-build');
 
     // Check if the input field exists
     const inputField = page.locator('#game-search');
@@ -41,7 +41,7 @@ test('displays input field to filter by name', async ({ page }) => {
 });
 
 test('filters games using discount slider', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/astro-build');
 
     const discountSlider = page.locator('#discount-slider');
     const gameItems = page.locator('.game-item');
@@ -91,7 +91,7 @@ test('filters games using discount slider', async ({ page }) => {
 });
 
 test('filters games using both search input and discount slider', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/astro-build');
 
     const searchInput = page.locator('#game-search');
     const discountSlider = page.locator('#discount-slider');
